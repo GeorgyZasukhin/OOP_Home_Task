@@ -10,10 +10,10 @@ class Dish
 public:
     explicit Dish(std::string name);
     void addIngredient(Ingredient ingredient);
-    Ingredient& ingredientAt(std::size_t index);
-    const Ingredient& ingredientAt(std::size_t index) const;
-    std::size_t ingredientCount() const noexcept;
-    const std::string& name() const noexcept;
+    Ingredient& getIngredientAt(std::size_t index);
+    const Ingredient& getIngredientAt(std::size_t index) const;
+    std::size_t getIngredientCount() const noexcept;
+    const std::string& getName() const noexcept;
 
 private:
     std::string name_;

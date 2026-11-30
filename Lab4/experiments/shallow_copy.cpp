@@ -17,7 +17,7 @@ public:
     }
 #endif
 
-    const Ingredient& at(std::size_t index) const
+    const Ingredient& getIngredientAt(std::size_t index) const
     {
         return items_[index];
     }
@@ -28,7 +28,7 @@ private:
 
 void printIngredients(BrokenIngredientList copy)
 {
-    std::cout << copy.at(0).name << '\n' << copy.at(1).name << std::endl;
+    std::cout << copy.getIngredientAt(0).name << '\n' << copy.getIngredientAt(1).name << std::endl;
 }
 
 int main()

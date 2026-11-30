@@ -14,6 +14,6 @@ int main()
     }
     std::cout << std::boolalpha << "nothrow move: "
               << std::is_nothrow_move_constructible_v<IngredientList>
-              << "\ncopies: " << IngredientList::copies()
-              << "\nmoves: " << IngredientList::moves() << '\n';
+              << "\ncopies: " << IngredientList::getCopyCount()
+              << "\nmoves: " << IngredientList::getMoveCount() << '\n';
 }

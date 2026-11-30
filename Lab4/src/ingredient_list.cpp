@@ -88,12 +88,12 @@ void IngredientList::add(Ingredient ingredient)
     ++size_;
 }
 
-Ingredient& IngredientList::at(std::size_t index)
+Ingredient& IngredientList::getIngredientAt(std::size_t index)
 {
-    return const_cast<Ingredient&>(std::as_const(*this).at(index));
+    return const_cast<Ingredient&>(std::as_const(*this).getIngredientAt(index));
 }
 
-const Ingredient& IngredientList::at(std::size_t index) const
+const Ingredient& IngredientList::getIngredientAt(std::size_t index) const
 {
     if (index >= size_)
     {
@@ -102,7 +102,7 @@ const Ingredient& IngredientList::at(std::size_t index) const
     return items_[index];
 }
 
-std::size_t IngredientList::size() const noexcept
+std::size_t IngredientList::getSize() const noexcept
 {
     return size_;
 }
@@ -113,12 +113,12 @@ void IngredientList::resetCounts() noexcept
     moves_ = 0;
 }
 
-std::size_t IngredientList::copies() noexcept
+std::size_t IngredientList::getCopyCount() noexcept
 {
     return copies_;
 }
 
-std::size_t IngredientList::moves() noexcept
+std::size_t IngredientList::getMoveCount() noexcept
 {
     return moves_;
 }

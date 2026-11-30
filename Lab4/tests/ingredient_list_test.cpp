@@ -17,9 +17,9 @@ TEST_CASE_TEMPLATE("Copy creates a separate array", List,
     List source;
     source.add({"Tomato", 150});
     List copy{source};
-    REQUIRE(copy.size() == 1);
-    CHECK(copy.at(0).name == "Tomato");
-    CHECK(&copy.at(0) != &source.at(0));
+    REQUIRE(copy.getSize() == 1);
+    CHECK(copy.getIngredientAt(0).name == "Tomato");
+    CHECK(&copy.getIngredientAt(0) != &source.getIngredientAt(0));
 }
 
 TEST_CASE_TEMPLATE("Changes do not affect a copy", List,
@@ -28,9 +28,9 @@ TEST_CASE_TEMPLATE("Changes do not affect a copy", List,
     List source;
     source.add({"Tomato", 150});
     List copy{source};
-    source.at(0) = {"Cucumber", 80};
-    CHECK(copy.at(0).name == "Tomato");
-    CHECK(copy.at(0).grams == 150);
+    source.getIngredientAt(0) = {"Cucumber", 80};
+    CHECK(copy.getIngredientAt(0).name == "Tomato");
+    CHECK(copy.getIngredientAt(0).grams == 150);
 }
 
 TEST_CASE_TEMPLATE("Copy assignment replaces existing and empty lists", List,
@@ -43,16 +43,16 @@ TEST_CASE_TEMPLATE("Copy assignment replaces existing and empty lists", List,
     List empty;
     full = source;
     empty = source;
-    REQUIRE(full.size() == 1);
-    REQUIRE(empty.size() == 1);
-    CHECK(full.at(0).name == "Tomato");
-    CHECK(empty.at(0).grams == 150);
-    source.at(0).grams = 200;
-    CHECK(full.at(0).grams == 150);
-    CHECK(empty.at(0).grams == 150);
+    REQUIRE(full.getSize() == 1);
+    REQUIRE(empty.getSize() == 1);
+    CHECK(full.getIngredientAt(0).name == "Tomato");
+    CHECK(empty.getIngredientAt(0).grams == 150);
+    source.getIngredientAt(0).grams = 200;
+    CHECK(full.getIngredientAt(0).grams == 150);
+    CHECK(empty.getIngredientAt(0).grams == 150);
     const List blank;
     full = blank;
-    CHECK(full.size() == 0);
+    CHECK(full.getSize() == 0);
 }
 
 TEST_CASE_TEMPLATE("Copy self-assignment preserves contents", List,
@@ -62,8 +62,8 @@ TEST_CASE_TEMPLATE("Copy self-assignment preserves contents", List,
     list.add({"Tomato", 150});
     const List& same = list;
     list = same;
-    REQUIRE(list.size() == 1);
-    CHECK(list.at(0).grams == 150);
+    REQUIRE(list.getSize() == 1);
+    CHECK(list.getIngredientAt(0).grams == 150);
 }
 
 TEST_CASE_TEMPLATE("Move construction transfers contents", List,
@@ -72,15 +72,15 @@ TEST_CASE_TEMPLATE("Move construction transfers contents", List,
     List source;
     source.add({"Tomato", 150});
     List target{std::move(source)};
-    REQUIRE(target.size() == 1);
-    CHECK(target.at(0).name == "Tomato");
+    REQUIRE(target.getSize() == 1);
+    CHECK(target.getIngredientAt(0).name == "Tomato");
     if constexpr (std::is_same_v<List, IngredientList>)
     {
-        CHECK(source.size() == 0);
-        CHECK_THROWS_AS(source.at(0), std::out_of_range);
+        CHECK(source.getSize() == 0);
+        CHECK_THROWS_AS(source.getIngredientAt(0), std::out_of_range);
     }
     source.add({"New", 1});
-    CHECK(source.at(source.size() - 1).name == "New");
+    CHECK(source.getIngredientAt(source.getSize() - 1).name == "New");
 }
 
 TEST_CASE_TEMPLATE("Move assignment replaces the old resource", List,
@@ -91,14 +91,14 @@ TEST_CASE_TEMPLATE("Move assignment replaces the old resource", List,
     List target;
     target.add({"Onion", 25});
     target = std::move(source);
-    REQUIRE(target.size() == 1);
-    CHECK(target.at(0).name == "Tomato");
+    REQUIRE(target.getSize() == 1);
+    CHECK(target.getIngredientAt(0).name == "Tomato");
     if constexpr (std::is_same_v<List, IngredientList>)
     {
-        CHECK(source.size() == 0);
+        CHECK(source.getSize() == 0);
     }
     source.add({"New", 1});
-    CHECK(source.at(source.size() - 1).name == "New");
+    CHECK(source.getIngredientAt(source.getSize() - 1).name == "New");
 }
 
 TEST_CASE_TEMPLATE("Growth, bounds and destruction after scope", List,
@@ -106,15 +106,15 @@ TEST_CASE_TEMPLATE("Growth, bounds and destruction after scope", List,
 {
     {
         List list;
-        CHECK_THROWS_AS(list.at(0), std::out_of_range);
+        CHECK_THROWS_AS(list.getIngredientAt(0), std::out_of_range);
         list.add({"Tomato", 150});
-        list.add(list.at(0));
+        list.add(list.getIngredientAt(0));
         list.add({"Oil", 15});
         const List& readOnly = list;
-        REQUIRE(readOnly.size() == 3);
-        CHECK(readOnly.at(1).name == "Tomato");
-        CHECK(readOnly.at(2).grams == 15);
-        CHECK_THROWS_AS(readOnly.at(3), std::out_of_range);
+        REQUIRE(readOnly.getSize() == 3);
+        CHECK(readOnly.getIngredientAt(1).name == "Tomato");
+        CHECK(readOnly.getIngredientAt(2).grams == 15);
+        CHECK_THROWS_AS(readOnly.getIngredientAt(3), std::out_of_range);
     } // ASan verifies that destruction leaves no invalid access.
 }
 
@@ -124,8 +124,8 @@ TEST_CASE("Manual move self-assignment preserves the resource")
     list.add({"Oil", 15});
     IngredientList& same = list;
     list = std::move(same);
-    REQUIRE(list.size() == 1);
-    CHECK(list.at(0).grams == 15);
+    REQUIRE(list.getSize() == 1);
+    CHECK(list.getIngredientAt(0).grams == 15);
 }
 
 TEST_CASE("Copying a menu preserves the original recipe")
@@ -134,6 +134,6 @@ TEST_CASE("Copying a menu preserves the original recipe")
     menu.emplace_back("Salad");
     menu.at(0).addIngredient({"Tomato", 150});
     const Menu copy = menu;
-    menu.at(0).ingredientAt(0).grams = 200;
-    CHECK(copy.at(0).ingredientAt(0).grams == 150);
+    menu.at(0).getIngredientAt(0).grams = 200;
+    CHECK(copy.at(0).getIngredientAt(0).grams == 150);
 }

@@ -12,22 +12,22 @@ void Dish::addIngredient(Ingredient ingredient)
     ingredients_.add(std::move(ingredient));
 }
 
-Ingredient& Dish::ingredientAt(std::size_t index)
+Ingredient& Dish::getIngredientAt(std::size_t index)
 {
-    return ingredients_.at(index);
+    return ingredients_.getIngredientAt(index);
 }
 
-const Ingredient& Dish::ingredientAt(std::size_t index) const
+const Ingredient& Dish::getIngredientAt(std::size_t index) const
 {
-    return ingredients_.at(index);
+    return ingredients_.getIngredientAt(index);
 }
 
-std::size_t Dish::ingredientCount() const noexcept
+std::size_t Dish::getIngredientCount() const noexcept
 {
-    return ingredients_.size();
+    return ingredients_.getSize();
 }
 
-const std::string& Dish::name() const noexcept
+const std::string& Dish::getName() const noexcept
 {
     return name_;
 }

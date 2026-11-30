@@ -29,13 +29,13 @@ public:
     IngredientList& operator=(IngredientList&& other) noexcept;
 
     void add(Ingredient ingredient);
-    Ingredient& at(std::size_t index);
-    const Ingredient& at(std::size_t index) const;
-    std::size_t size() const noexcept;
+    Ingredient& getIngredientAt(std::size_t index);
+    const Ingredient& getIngredientAt(std::size_t index) const;
+    std::size_t getSize() const noexcept;
 
     static void resetCounts() noexcept;
-    static std::size_t copies() noexcept;
-    static std::size_t moves() noexcept;
+    static std::size_t getCopyCount() noexcept;
+    static std::size_t getMoveCount() noexcept;
 
     friend void swap(IngredientList& first, IngredientList& second) noexcept;
 

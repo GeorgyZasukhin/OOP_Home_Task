@@ -13,17 +13,17 @@ public:
         items_.push_back(std::move(ingredient));
     }
 
-    Ingredient& at(std::size_t index)
+    Ingredient& getIngredientAt(std::size_t index)
     {
         return items_.at(index);
     }
 
-    const Ingredient& at(std::size_t index) const
+    const Ingredient& getIngredientAt(std::size_t index) const
     {
         return items_.at(index);
     }
 
-    std::size_t size() const noexcept
+    std::size_t getSize() const noexcept
     {
         return items_.size();
     }
