@@ -1,0 +1,29 @@
+Test project build-sanitized
+      Start  1: addition
+ 1/12 Test  #1: addition .........................   Passed    0.93 sec
+      Start  2: arithmetic
+ 2/12 Test  #2: arithmetic .......................   Passed    0.03 sec
+      Start  3: overflow
+ 3/12 Test  #3: overflow .........................   Passed    0.04 sec
+      Start  4: comparisons
+ 4/12 Test  #4: comparisons ......................   Passed    0.03 sec
+      Start  5: equality
+ 5/12 Test  #5: equality .........................   Passed    0.03 sec
+      Start  6: ordering
+ 6/12 Test  #6: ordering .........................   Passed    0.03 sec
+      Start  7: sorting
+ 7/12 Test  #7: sorting ..........................   Passed    0.04 sec
+      Start  8: formatting
+ 8/12 Test  #8: formatting .......................   Passed    0.03 sec
+      Start  9: numeric_input
+ 9/12 Test  #9: numeric_input ....................   Passed    0.03 sec
+      Start 10: article_input
+10/12 Test #10: article_input ....................   Passed    0.03 sec
+      Start 11: round_trip
+11/12 Test #11: round_trip .......................   Passed    0.03 sec
+      Start 12: atomic_load
+12/12 Test #12: atomic_load ......................   Passed    0.03 sec
+
+100% tests passed out of 12
+
+Total Test time (real) =   1.28 sec

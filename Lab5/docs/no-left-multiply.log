@@ -1,0 +1,7 @@
+main.cpp:17:34: error: invalid operands to binary expression ('int' and 'const SheetCount')
+   17 |               << "3 * a = " << 3 * a << '\n'
+      |                                ~ ^ ~
+./sheet_count.h:25:12: note: candidate function not viable: no known conversion from 'int' to 'SheetCount' for 1st argument
+   25 | SheetCount operator*(SheetCount count, int factor);
+      |            ^         ~~~~~~~~~~~~~~~~
+1 error generated.

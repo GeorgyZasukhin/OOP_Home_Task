@@ -1,0 +1,11 @@
+Compile article_archive.cpp: -fsanitize=address,undefined -fno-omit-frame-pointer
+Compile article.cpp: -fsanitize=address,undefined -fno-omit-frame-pointer
+Compile stream_operators.cpp: -fsanitize=address,undefined -fno-omit-frame-pointer
+Compile sheet_count.cpp: -fsanitize=address,undefined -fno-omit-frame-pointer
+[ 55%] Built target article_archive
+Compile main.cpp: -fsanitize=address,undefined -fno-omit-frame-pointer
+Compile test_operators.cpp: -fsanitize=address,undefined -fno-omit-frame-pointer
+[ 88%] Linking CXX executable Lab5
+[ 88%] Built target Lab5
+[100%] Linking CXX executable test_operators
+[100%] Built target test_operators

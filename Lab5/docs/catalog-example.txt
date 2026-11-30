@@ -1,0 +1,4 @@
+"10.1000/a" "Algorithms" "Bondar" 2022 1.80
+"10.1000/b" "Memory" "Koval" 2023 0.70
+"10.1000/d" "Sorting" "Petrenko" 2025 2.10
+"10.1000/c" "Vectors" "Petrenko" 2024 1.25

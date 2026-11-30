@@ -1,0 +1,16 @@
+a + b = 1.95
+a - b = 0.55
+a * 3 = 3.75
+3 * a = 3.75
+-a = -1.25
+
+"10.1000/a" "Algorithms" "Bondar" 2022 1.80
+"10.1000/b" "Memory" "Koval" 2023 0.70
+"10.1000/d" "Sorting" "Petrenko" 2025 2.10
+"10.1000/c" "Vectors" "Petrenko" 2024 1.25
+Vector: 5, set: 4
+Total author sheets: 5.85
+Invalid record rejected; article preserved
+Saved catalog.txt
+Read catalog.txt
+All fields equal: true
