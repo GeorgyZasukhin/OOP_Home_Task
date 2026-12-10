@@ -1,0 +1,620 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EA8B30356E2E51C7BF954AFD /* access_request.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = CC2312065D8D5D73A84F6DF4 /* access_request.cpp */;
+		};
+		A5596E468E135598B91FB942 /* conference_paper.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 4A416532741551C5A415F3F0 /* conference_paper.cpp */;
+		};
+		198A7465DE80513B96CBB523 /* journal_article.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 1D55CAE53B2D5003A713FF16 /* journal_article.cpp */;
+		};
+		AD0120C0D27A5267A0FF8FBC /* preprint.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 57F877E4B08C5AC48F75A923 /* preprint.cpp */;
+		};
+		31C2854E662B59669BD2D7B3 /* publication.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = D22222EA7F435045B44137DE /* publication.cpp */;
+		};
+		9703D95D3006577CA48AFA83 /* publication_archive.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 9B7D31C98824533A9F9F3141 /* publication_archive.cpp */;
+		};
+		27D3A803A7365050A087154E /* sheet_count.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 9E60E6DBC15A5B3DAD0C97CD /* sheet_count.cpp */;
+		};
+		4E6974733DFD58A792E3337B /* sheet_count_io.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = BE5CDBACA24250E2BC3F3C0E /* sheet_count_io.cpp */;
+		};
+		AB1C9EBD2265531DAA7FE88D /* main.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = B1FEA715452450559AB774E9 /* main.cpp */;
+		};
+		5415B93604035B269F7530FE /* access_request.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = CC2312065D8D5D73A84F6DF4 /* access_request.cpp */;
+		};
+		9FACE131BF715D7BB25B69E1 /* conference_paper.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 4A416532741551C5A415F3F0 /* conference_paper.cpp */;
+		};
+		8BE58CECEF9057D3A7202EEB /* journal_article.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 1D55CAE53B2D5003A713FF16 /* journal_article.cpp */;
+		};
+		C9B089E3794C544CA5A1B528 /* preprint.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 57F877E4B08C5AC48F75A923 /* preprint.cpp */;
+		};
+		6CEABC6C881658BABF74F4D9 /* publication.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = D22222EA7F435045B44137DE /* publication.cpp */;
+		};
+		E8ACF4F287E0593D8F669B0C /* publication_archive.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 9B7D31C98824533A9F9F3141 /* publication_archive.cpp */;
+		};
+		23256EE7C1485E81AD5E6A6C /* sheet_count.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 9E60E6DBC15A5B3DAD0C97CD /* sheet_count.cpp */;
+		};
+		DE95F99C501D52738F910BD8 /* sheet_count_io.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = BE5CDBACA24250E2BC3F3C0E /* sheet_count_io.cpp */;
+		};
+		A89493DF2CC954A29ADD68A2 /* test_hierarchy.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = D4E9B6F6F77B5FE1A543C853 /* test_hierarchy.cpp */;
+		};
+		D229EDE4CFB15E09A8630E33 /* diamond.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = E0F1240C365E53628930AAFC /* diamond.cpp */;
+		};
+		231AA0FDE770558781471F54 /* lifetime.cpp in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = C699D50716975DFBBD89EE12 /* lifetime.cpp */;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CC2312065D8D5D73A84F6DF4 /* access_request.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "access_request.cpp";
+			sourceTree = "<group>";
+		};
+		CCFED7A9370152D586B9DB91 /* access_request.h */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "access_request.h";
+			sourceTree = "<group>";
+		};
+		4A416532741551C5A415F3F0 /* conference_paper.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "conference_paper.cpp";
+			sourceTree = "<group>";
+		};
+		17694E9271BC57A887FF2489 /* conference_paper.h */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "conference_paper.h";
+			sourceTree = "<group>";
+		};
+		1D55CAE53B2D5003A713FF16 /* journal_article.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "journal_article.cpp";
+			sourceTree = "<group>";
+		};
+		99D31E4E54EB59BD85F7BBC4 /* journal_article.h */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "journal_article.h";
+			sourceTree = "<group>";
+		};
+		B1FEA715452450559AB774E9 /* main.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "main.cpp";
+			sourceTree = "<group>";
+		};
+		57F877E4B08C5AC48F75A923 /* preprint.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "preprint.cpp";
+			sourceTree = "<group>";
+		};
+		3590D7B6ED855512BAEF943C /* preprint.h */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "preprint.h";
+			sourceTree = "<group>";
+		};
+		D22222EA7F435045B44137DE /* publication.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "publication.cpp";
+			sourceTree = "<group>";
+		};
+		DF3C17A523C55AC58385A045 /* publication.h */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "publication.h";
+			sourceTree = "<group>";
+		};
+		9B7D31C98824533A9F9F3141 /* publication_archive.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "publication_archive.cpp";
+			sourceTree = "<group>";
+		};
+		FD0BFA5C0E0A50C7B758C7B2 /* publication_archive.h */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "publication_archive.h";
+			sourceTree = "<group>";
+		};
+		9E60E6DBC15A5B3DAD0C97CD /* sheet_count.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "sheet_count.cpp";
+			sourceTree = "<group>";
+		};
+		FA47A85F462D53C8AE9B2232 /* sheet_count.h */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "sheet_count.h";
+			sourceTree = "<group>";
+		};
+		BE5CDBACA24250E2BC3F3C0E /* sheet_count_io.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "sheet_count_io.cpp";
+			sourceTree = "<group>";
+		};
+		D4E9B6F6F77B5FE1A543C853 /* test_hierarchy.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "test_hierarchy.cpp";
+			sourceTree = "<group>";
+		};
+		E0F1240C365E53628930AAFC /* diamond.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "diamond.cpp";
+			sourceTree = "<group>";
+		};
+		C699D50716975DFBBD89EE12 /* lifetime.cpp */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.cpp.cpp;
+			path = "lifetime.cpp";
+			sourceTree = "<group>";
+		};
+		B56927964E765449B33AD4CC /* hierarchy.md */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = net.daringfireball.markdown;
+			path = "hierarchy.md";
+			sourceTree = "<group>";
+		};
+		DB9E5156CB1E5BEA95002335 /* Lab6 */ = {
+			isa = PBXFileReference;
+			explicitFileType = compiled.mach-o.executable;
+			includeInIndex = 0;
+			path = "Lab6";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		79C7C8A649765F7EBC1DDF6D /* Lab6Tests */ = {
+			isa = PBXFileReference;
+			explicitFileType = compiled.mach-o.executable;
+			includeInIndex = 0;
+			path = "Lab6Tests";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		5C178C54A2645E26B1685455 /* Lab6Diamond */ = {
+			isa = PBXFileReference;
+			explicitFileType = compiled.mach-o.executable;
+			includeInIndex = 0;
+			path = "Lab6Diamond";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8CF8F959F85A51C483125EDF /* Lab6Lifetime */ = {
+			isa = PBXFileReference;
+			explicitFileType = compiled.mach-o.executable;
+			includeInIndex = 0;
+			path = "Lab6Lifetime";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		181DE09755CE505E9905FEE4 /* README.md */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = net.daringfireball.markdown;
+			path = "README.md";
+			sourceTree = "<group>";
+		};
+		0F334A7A573F5483B557BBDB /* CMakeLists.txt */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = "CMakeLists.txt";
+			sourceTree = "<group>";
+		};
+		6E97147368D3553EBCADE865 /* Lab6_Zasukhin_Georgy_V9.docx */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = "Lab6_Zasukhin_Georgy_V9.docx";
+			sourceTree = "<group>";
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		C72BFB8A96FA57FD865FA88B /* src */ = {
+			isa = PBXGroup;
+			children = (
+				CC2312065D8D5D73A84F6DF4 /* access_request.cpp */,
+				CCFED7A9370152D586B9DB91 /* access_request.h */,
+				4A416532741551C5A415F3F0 /* conference_paper.cpp */,
+				17694E9271BC57A887FF2489 /* conference_paper.h */,
+				1D55CAE53B2D5003A713FF16 /* journal_article.cpp */,
+				99D31E4E54EB59BD85F7BBC4 /* journal_article.h */,
+				B1FEA715452450559AB774E9 /* main.cpp */,
+				57F877E4B08C5AC48F75A923 /* preprint.cpp */,
+				3590D7B6ED855512BAEF943C /* preprint.h */,
+				D22222EA7F435045B44137DE /* publication.cpp */,
+				DF3C17A523C55AC58385A045 /* publication.h */,
+				9B7D31C98824533A9F9F3141 /* publication_archive.cpp */,
+				FD0BFA5C0E0A50C7B758C7B2 /* publication_archive.h */,
+				9E60E6DBC15A5B3DAD0C97CD /* sheet_count.cpp */,
+				FA47A85F462D53C8AE9B2232 /* sheet_count.h */,
+				BE5CDBACA24250E2BC3F3C0E /* sheet_count_io.cpp */,
+			);
+			path = "src";
+			sourceTree = "<group>";
+		};
+		7C476E062A3F5DD980730D79 /* tests */ = {
+			isa = PBXGroup;
+			children = (
+				D4E9B6F6F77B5FE1A543C853 /* test_hierarchy.cpp */,
+			);
+			path = "tests";
+			sourceTree = "<group>";
+		};
+		B0345D8481B65C358467FBB7 /* experiments */ = {
+			isa = PBXGroup;
+			children = (
+				E0F1240C365E53628930AAFC /* diamond.cpp */,
+				C699D50716975DFBBD89EE12 /* lifetime.cpp */,
+			);
+			path = "experiments";
+			sourceTree = "<group>";
+		};
+		5934DFC2DFFD5DAA8FB76752 /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				B56927964E765449B33AD4CC /* hierarchy.md */,
+			);
+			path = "docs";
+			sourceTree = "<group>";
+		};
+		7036695383FA570097DF5A75 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB9E5156CB1E5BEA95002335 /* Lab6 */,
+				79C7C8A649765F7EBC1DDF6D /* Lab6Tests */,
+				5C178C54A2645E26B1685455 /* Lab6Diamond */,
+				8CF8F959F85A51C483125EDF /* Lab6Lifetime */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		ABDB76C693BC5F898479E6A7 /* Project files */ = {
+			isa = PBXGroup;
+			children = (
+				C72BFB8A96FA57FD865FA88B /* src */,
+				7C476E062A3F5DD980730D79 /* tests */,
+				B0345D8481B65C358467FBB7 /* experiments */,
+				5934DFC2DFFD5DAA8FB76752 /* docs */,
+				181DE09755CE505E9905FEE4 /* README.md */,
+				0F334A7A573F5483B557BBDB /* CMakeLists.txt */,
+				6E97147368D3553EBCADE865 /* Lab6_Zasukhin_Georgy_V9.docx */,
+				7036695383FA570097DF5A75 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		28DA7E494413532DA24E9AEE /* Lab6 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BA1EDED889F756B28B93A803 /* Build configurations for Lab6 */;
+			buildPhases = (
+				ECC8091937D75CD087247172 /* Sources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "Lab6";
+			productName = "Lab6";
+			productReference = DB9E5156CB1E5BEA95002335 /* Lab6 */;
+			productType = "com.apple.product-type.tool";
+		};
+		B7867F5C91AA5822BED2AF5B /* Lab6 Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 159F089B6D9752D58117D323 /* Build configurations for Lab6 Tests */;
+			buildPhases = (
+				293304C8EDFE516AB1ADBC7B /* Sources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "Lab6 Tests";
+			productName = "Lab6Tests";
+			productReference = 79C7C8A649765F7EBC1DDF6D /* Lab6Tests */;
+			productType = "com.apple.product-type.tool";
+		};
+		669CBD9A8B085A058E10E89D /* Lab6 Diamond */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 422BEBAE38A3586687513C92 /* Build configurations for Lab6 Diamond */;
+			buildPhases = (
+				6019FC0EFBEB53AA8C8A7C63 /* Sources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "Lab6 Diamond";
+			productName = "Lab6Diamond";
+			productReference = 5C178C54A2645E26B1685455 /* Lab6Diamond */;
+			productType = "com.apple.product-type.tool";
+		};
+		D5C24D275AD6502D98EA4E32 /* Lab6 Lifetime */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64AC1A5A9C145AD8B9BC26C8 /* Build configurations for Lab6 Lifetime */;
+			buildPhases = (
+				14375C2562EA555AAED717BD /* Sources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "Lab6 Lifetime";
+			productName = "Lab6Lifetime";
+			productReference = 8CF8F959F85A51C483125EDF /* Lab6Lifetime */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0260446A6B205B2DB9AEDB92 /* Project object */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1620; };
+			buildConfigurationList = 34AB32DFF86558379B0A5F28 /* Build configurations for project Lab6 */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ABDB76C693BC5F898479E6A7 /* Project files */;
+			productRefGroup = 7036695383FA570097DF5A75 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				28DA7E494413532DA24E9AEE /* Lab6 */,
+				B7867F5C91AA5822BED2AF5B /* Lab6 Tests */,
+				669CBD9A8B085A058E10E89D /* Lab6 Diamond */,
+				D5C24D275AD6502D98EA4E32 /* Lab6 Lifetime */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ECC8091937D75CD087247172 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA8B30356E2E51C7BF954AFD /* access_request.cpp in Sources */,
+				A5596E468E135598B91FB942 /* conference_paper.cpp in Sources */,
+				198A7465DE80513B96CBB523 /* journal_article.cpp in Sources */,
+				AD0120C0D27A5267A0FF8FBC /* preprint.cpp in Sources */,
+				31C2854E662B59669BD2D7B3 /* publication.cpp in Sources */,
+				9703D95D3006577CA48AFA83 /* publication_archive.cpp in Sources */,
+				27D3A803A7365050A087154E /* sheet_count.cpp in Sources */,
+				4E6974733DFD58A792E3337B /* sheet_count_io.cpp in Sources */,
+				AB1C9EBD2265531DAA7FE88D /* main.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		293304C8EDFE516AB1ADBC7B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5415B93604035B269F7530FE /* access_request.cpp in Sources */,
+				9FACE131BF715D7BB25B69E1 /* conference_paper.cpp in Sources */,
+				8BE58CECEF9057D3A7202EEB /* journal_article.cpp in Sources */,
+				C9B089E3794C544CA5A1B528 /* preprint.cpp in Sources */,
+				6CEABC6C881658BABF74F4D9 /* publication.cpp in Sources */,
+				E8ACF4F287E0593D8F669B0C /* publication_archive.cpp in Sources */,
+				23256EE7C1485E81AD5E6A6C /* sheet_count.cpp in Sources */,
+				DE95F99C501D52738F910BD8 /* sheet_count_io.cpp in Sources */,
+				A89493DF2CC954A29ADD68A2 /* test_hierarchy.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6019FC0EFBEB53AA8C8A7C63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D229EDE4CFB15E09A8630E33 /* diamond.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		14375C2562EA555AAED717BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				231AA0FDE770558781471F54 /* lifetime.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0AA4E50C59965EB59159412C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6";
+			};
+			name = Debug;
+		};
+		7F42600B87CD503F84A635D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6";
+			};
+			name = Release;
+		};
+		BB55133E5A335A8AB1FF28C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6Tests";
+			};
+			name = Debug;
+		};
+		8F26E2EF726D53E69AB452BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6Tests";
+			};
+			name = Release;
+		};
+		E8FF1144CF8551B7B3319124 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6Diamond";
+			};
+			name = Debug;
+		};
+		396E00C2A4B05C10BDFBA940 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6Diamond";
+			};
+			name = Release;
+		};
+		D8B430E590E756FF91A3D761 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6Lifetime";
+			};
+			name = Debug;
+		};
+		B214115C3DEF5F3CBB9585C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/src";
+				PRODUCT_NAME = "Lab6Lifetime";
+			};
+			name = Release;
+		};
+		3159E783606850848288FE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				OTHER_CPLUSPLUSFLAGS = ("$(inherited)", "-Wall", "-Wextra", "-Wpedantic");
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		CEAF5F6ECAFE557687846F25 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				OTHER_CPLUSPLUSFLAGS = ("$(inherited)", "-Wall", "-Wextra", "-Wpedantic");
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_OPTIMIZATION_LEVEL = s;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BA1EDED889F756B28B93A803 /* Build configurations for Lab6 */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0AA4E50C59965EB59159412C /* Debug */,
+				7F42600B87CD503F84A635D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		159F089B6D9752D58117D323 /* Build configurations for Lab6 Tests */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB55133E5A335A8AB1FF28C6 /* Debug */,
+				8F26E2EF726D53E69AB452BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		422BEBAE38A3586687513C92 /* Build configurations for Lab6 Diamond */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8FF1144CF8551B7B3319124 /* Debug */,
+				396E00C2A4B05C10BDFBA940 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		64AC1A5A9C145AD8B9BC26C8 /* Build configurations for Lab6 Lifetime */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8B430E590E756FF91A3D761 /* Debug */,
+				B214115C3DEF5F3CBB9585C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		34AB32DFF86558379B0A5F28 /* Build configurations for project Lab6 */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3159E783606850848288FE8E /* Debug */,
+				CEAF5F6ECAFE557687846F25 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0260446A6B205B2DB9AEDB92 /* Project object */;
+}
